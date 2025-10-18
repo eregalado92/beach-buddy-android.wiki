@@ -25,6 +25,8 @@ Beach Buddy is a location-aware Android app that aggregates beach and ocean cond
 - Create alert rules & receive push notifications
 - Log a session (prefilled from latest conditions, add notes/photos)
 - Settings: units, home spot, notification toggles
+- [Data Model & Security](./Data-Model-&-Security)
+
 
 **Stretch**
 - Nearby spots map, offline cache, basic analytics (“best windows”), iOS build (if time)
