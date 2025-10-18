@@ -9,6 +9,7 @@ Beach Buddy is a location-aware Android app that aggregates beach and ocean cond
 **Pain points:** info scattered across sites, conditions change hourly, logs are unstructured.  
 **Solution:** single dashboard (today + next 24–48h), configurable alerts, one-tap session logging with auto-prefilled conditions.  
 **Success (MVP):** plan in <30s; ≥5 logs/user in 2 weeks; at least one meaningful alert/week.
+- [External Data & Endpoints](./External-Data-&-Endpoints)
 
 ## Platform
 - **Primary:** Android (API 24+). Built with **React Native (Expo)** using TypeScript.
