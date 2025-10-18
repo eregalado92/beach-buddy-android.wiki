@@ -182,7 +182,7 @@ _(Marked with **[x]** where confirmed; you can revise later.)_
 **Environment & Builds**
 - [x] EAS builds
 - [x] `.env` keys documented in README
-- [ ] `.env.example` file committed with placeholders → **Action:** add file
+- [x] `.env.example` file committed with placeholders → **Action:** add file
 
 **Testing**
 - [x] Unit/UI: Jest + React Native Testing Library
