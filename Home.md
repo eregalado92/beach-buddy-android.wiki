@@ -14,6 +14,8 @@ Beach Buddy is a location-aware Android app that aggregates beach and ocean cond
 - **Primary:** Android (API 24+). Built with **React Native (Expo)** using TypeScript.
 - **Device features:** Geolocation, notifications, camera (for log photos).
 - **Backend:** Firebase (Auth, Firestore, Storage, Cloud Functions, FCM).
+- [Functional Scope](./Functional-Scope)
+
 
 ## Functionality
 **MVP**
