@@ -147,3 +147,55 @@ TBD: Alerts List, Settings.
 
 ## 15) Changelog
 Full week-by-week: **[CHANGELOG](https://github.com/eregalado92/beach-buddy-android/blob/main/CHANGELOG.md)**
+
+---
+
+## 16) Tech specifics — Confirmation Checklist ✅
+_(Marked with **[x]** where confirmed; you can revise later.)_
+
+**Frontend**
+- [x] Framework: Expo React Native (TypeScript)
+- [x] Navigation: React Navigation
+- [x] UI: **custom React Native components** (StyleSheet-based; keep deps minimal)
+
+**State & Data**
+- [x] Client state: **Zustand**  ☐  Redux Toolkit
+- [x] Server cache/fetching: React Query
+- [x] Forms/validation: basic RN + minimal helpers (add a library only if needed)
+
+**Backend (Firebase)**
+- [x] Auth: Firebase Auth (email/password)
+- [x] Database: Firestore
+- [x] Storage: Firebase Storage (session photos)
+- [x] Cloud Functions: Node (fetch/cache NOAA/NWS + UV)
+- [x] Push: FCM
+
+**Platforms & Device**
+- [x] Primary target: Android API 24+
+- [x] Device features: Geolocation, Notifications, Camera
+
+**External Data**
+- [x] Marine conditions: NOAA/NWS (tide, wind, swell, advisories) via Functions
+- [x] UV: **NWS UV (primary)**; **OpenUV (fallback)** if needed
+- [x] Cache TTL: 30–60 minutes per spot
+
+**Environment & Builds**
+- [x] EAS builds
+- [x] `.env` keys documented in README
+- [ ] `.env.example` file committed with placeholders → **Action:** add file
+
+**Testing**
+- [x] Unit/UI: Jest + React Native Testing Library
+- [ ] Emulator suite: Firestore/Functions emulators scripted → **Action:** add npm scripts
+- [ ] Manual test checklist: geolocation perms, push test, camera upload
+
+**Security Rules (high level)**
+- [x] Auth required for user data
+- [x] Users read/write only their docs (`alerts`, `sessions`)
+- [x] `conditionsCache` read-only to clients (Functions write)
+- [x] Storage path: `userContent/{uid}/sessions/{sessionId}/...`
+
+**Decision log (TL;DR)**
+- State manager chosen: **Zustand**
+- UV source chosen: **NWS UV (primary), OpenUV fallback**
+- UI component approach: **Custom RN components (StyleSheet)**
