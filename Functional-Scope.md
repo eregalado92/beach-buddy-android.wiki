@@ -3,7 +3,7 @@
 
 Author: Emilio Regalado  
 Project: **Beach Buddy — Android-first (Expo React Native)**  
-Last updated: {{TODAY}}
+Last updated: {{10/18/2025}}
 
 ---
 
